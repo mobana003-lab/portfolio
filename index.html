@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohamed Elbana — Portfolio</title>
+  <meta name="description" content="Editorial multi-page portfolio showcase for Mohamed Elbana — built for GitHub Pages and Cloudflare Pages." />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- Editorial Color Strip -->
+  <div class="top-color-strip" aria-hidden="true">
+    <span></span><span></span><span></span>
+  </div>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand-link">
+        <span class="brand-badge">ME</span>
+        <span>
+          <span class="brand-name">Mohamed Elbana</span>
+          <span class="brand-sub">Portfolio · 2026</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="./index.html" class="nav-link active">Home</a>
+        <a href="./projects.html" class="nav-link">Work</a>
+        <a href="./about.html" class="nav-link">About</a>
+        <a href="./contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="theme-switcher" title="Switch color palette">
+          <button type="button" class="theme-dot active" data-set-theme="warm" aria-label="Warm Editorial theme"></button>
+          <button type="button" class="theme-dot" data-set-theme="cobalt" aria-label="Swiss Cobalt theme"></button>
+          <button type="button" class="theme-dot" data-set-theme="espresso" aria-label="Warm Dark theme"></button>
+        </div>
+        <a href="#email-box" class="btn btn-primary btn-sm hide-sm">Email Me &rarr;</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container section-stack page-enter">
+
+      <!-- Bento Editorial Hero -->
+      <section class="hero-grid">
+        <div class="card hero-story">
+          <div>
+            <div class="hero-top-meta">
+              <span class="status-pill">
+                <span class="status-dot"></span>
+                Available for New Roles · Demo
+              </span>
+              <span class="mono-label">CAIRO / REMOTE</span>
+            </div>
+
+            <h1 class="hero-title">
+              Digital marketing with
+              <span class="font-editorial accent-italic">human clarity</span>
+              &amp; sharp numbers.
+            </h1>
+
+            <p class="hero-desc">
+              I'm <strong>Mohamed Elbana</strong>. This multi-page demo shows how to present your story, sample case studies, and direct contact in a clean, memorable portfolio — focused on
+              <span id="focus-word" class="focus-chip">Paid Campaigns</span>.
+            </p>
+          </div>
+
+          <div class="btn-row">
+            <a href="./projects.html" class="btn btn-primary">See Sample Work &rarr;</a>
+            <a href="#email-box" class="btn btn-secondary">Send Me an Email</a>
+          </div>
+        </div>
+
+        <!-- Portrait Color-Blocked Card -->
+        <aside class="portrait-panel">
+          <div class="portrait-head">
+            <span>PORTRAIT / 01</span>
+            <span>MOHAMED ELBANA</span>
+          </div>
+
+          <div class="portrait-frame">
+            <div id="portrait-arch" class="portrait-arch"></div>
+            <img id="user-photo-img" class="portrait-img" alt="Mohamed Elbana Portrait" />
+
+            <svg id="sample-portrait-svg" viewBox="0 0 240 260" class="portrait-svg" xmlns="http://www.w3.org/2000/svg" aria-label="Editorial Sample Portrait">
+              <path d="M22 260 C26 198, 62 178, 120 178 C178 178, 214 198, 218 260 Z" fill="#1c4b3c" />
+              <path d="M90 180 L120 222 L150 180 Z" fill="#fffdf8" />
+              <path d="M88 180 L108 228 L90 236 L72 192 Z" fill="#13362b" />
+              <path d="M152 180 L132 228 L150 236 L168 192 Z" fill="#13362b" />
+              <rect x="105" y="150" width="30" height="34" rx="11" fill="#d59a74" />
+              <ellipse cx="78" cy="114" rx="7.5" ry="11.5" fill="#e0a884" />
+              <ellipse cx="162" cy="114" rx="7.5" ry="11.5" fill="#e0a884" />
+              <rect x="80" y="60" width="80" height="98" rx="38" fill="#eec09e" />
+              <path d="M78 102 C76 62, 98 44, 122 46 C148 48, 164 66, 162 102 C156 80, 146 73, 122 73 C98 73, 86 82, 78 102 Z" fill="#1b1a18" />
+              <path d="M95 101 Q104 97 112 100" stroke="#1b1a18" stroke-width="2.8" stroke-linecap="round" fill="none" />
+              <path d="M128 100 Q136 97 145 101" stroke="#1b1a18" stroke-width="2.8" stroke-linecap="round" fill="none" />
+              <circle cx="104" cy="112" r="3.4" fill="#171614" />
+              <circle cx="136" cy="112" r="3.4" fill="#171614" />
+              <path d="M108 136 Q120 145 132 136" stroke="#7d402b" stroke-width="2.6" stroke-linecap="round" fill="none" />
+            </svg>
+
+            <label class="swap-photo-btn">
+              <span id="photo-btn-label">Test Your Photo Here</span>
+              <input id="photo-upload-input" type="file" accept="image/*" />
+            </label>
+          </div>
+
+          <div class="portrait-footer">
+            <div style="font-size: 12px; line-height: 1.4;">
+              <strong style="display: block;">Sample Portrait Slot</strong>
+              <span style="opacity: 0.78;">Replace with your headshot</span>
+            </div>
+            <div class="stamp-wrap" aria-hidden="true">
+              <svg viewBox="0 0 100 100" class="stamp-svg">
+                <defs>
+                  <path id="stampCircle" d="M 50, 50 m -36, 0 a 36,36 0 1,1 72,0 a 36,36 0 1,1 -72,0" />
+                </defs>
+                <text fill="currentColor" font-size="11.5" font-weight="700" letter-spacing="2.4">
+                  <textPath href="#stampCircle">OPEN TO WORK • 2026 •</textPath>
+                </text>
+              </svg>
+              <span class="stamp-center"></span>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <!-- Kinetic Ribbon -->
+      <section class="ribbon-wrap" aria-label="Core Specialties">
+        <div class="ribbon-track">
+          <div class="ribbon-group">
+            <span>Performance Strategy</span><span>&#10038;</span>
+            <span>Creative A/B Testing</span><span>&#10038;</span>
+            <span>Direct-Response Copy</span><span>&#10038;</span>
+            <span>Conversion Funnels</span><span>&#10038;</span>
+            <span>Marketing Analytics</span><span>&#10038;</span>
+            <span>Campaign Automation</span><span>&#10038;</span>
+          </div>
+          <div class="ribbon-group" aria-hidden="true">
+            <span>Performance Strategy</span><span>&#10038;</span>
+            <span>Creative A/B Testing</span><span>&#10038;</span>
+            <span>Direct-Response Copy</span><span>&#10038;</span>
+            <span>Conversion Funnels</span><span>&#10038;</span>
+            <span>Marketing Analytics</span><span>&#10038;</span>
+            <span>Campaign Automation</span><span>&#10038;</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sample Metrics Strip -->
+      <section class="metrics-grid" aria-label="Sample Metrics">
+        <div class="metric-tile card-hover tint-1">
+          <div class="mono-label">01 / SAMPLE SPEND</div>
+          <div class="metric-val accent">$<span class="counter" data-target="120">120</span>K+</div>
+          <div class="metric-sub">Placeholder Ad Spend</div>
+        </div>
+        <div class="metric-tile card-hover tint-2">
+          <div class="mono-label">02 / CAMPAIGNS</div>
+          <div class="metric-val"><span class="counter" data-target="45">45</span>+</div>
+          <div class="metric-sub">Sample Launches</div>
+        </div>
+        <div class="metric-tile card-hover tint-3">
+          <div class="mono-label">03 / CONVERSION</div>
+          <div class="metric-val">+<span class="counter" data-target="38">38</span>%</div>
+          <div class="metric-sub">Sample Funnel Lift</div>
+        </div>
+        <div class="metric-tile card card-hover">
+          <div class="mono-label">04 / BRANDS</div>
+          <div class="metric-val"><span class="counter" data-target="18">18</span>+</div>
+          <div class="metric-sub">Demo Clients</div>
+        </div>
+      </section>
+
+      <!-- Featured Sample Projects -->
+      <section>
+        <div class="section-head">
+          <div>
+            <div class="mono-label accent-label">Selected Work</div>
+            <h2 class="section-title">Sample <span class="font-editorial">Case Studies</span></h2>
+          </div>
+          <a href="./projects.html" class="text-link">View All Projects &rarr;</a>
+        </div>
+
+        <div class="work-grid">
+          <article class="work-card card-hover tint-1" data-case="novawear">
+            <div>
+              <div class="work-card-top">
+                <span class="tag-pill">Paid Social</span>
+                <span class="mono-label">01</span>
+              </div>
+              <h3>NovaWear Apparel</h3>
+              <p>Sample e-commerce scaling story showing creative testing matrices and product page conversion lifts.</p>
+            </div>
+            <div class="work-card-foot">
+              <span>4.1x Sample ROAS</span>
+              <span class="arrow-circle">&rarr;</span>
+            </div>
+          </article>
+
+          <article class="work-card card-hover tint-2" data-case="pulsefit">
+            <div>
+              <div class="work-card-top">
+                <span class="tag-pill">Growth &amp; Flows</span>
+                <span class="mono-label">02</span>
+              </div>
+              <h3>PulseFit Mobile App</h3>
+              <p>Sample app launch pairing short-form ad creatives with automated user onboarding workflows.</p>
+            </div>
+            <div class="work-card-foot">
+              <span>-34% Sample CPA</span>
+              <span class="arrow-circle">&rarr;</span>
+            </div>
+          </article>
+
+          <article class="work-card card-hover tint-3" data-case="cloudaxis">
+            <div>
+              <div class="work-card-top">
+                <span class="tag-pill">B2B Strategy</span>
+                <span class="mono-label">03</span>
+              </div>
+              <h3>CloudAxis SaaS</h3>
+              <p>Sample B2B demand generation system with 30-day LinkedIn calendar and clean CRM attribution.</p>
+            </div>
+            <div class="work-card-foot">
+              <span>310+ Sample Leads</span>
+              <span class="arrow-circle">&rarr;</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Direct Send Email Postcard -->
+      <section id="email-box" class="email-postcard">
+        <div class="postcard-left">
+          <div>
+            <div class="mono-label" style="color: inherit; opacity: 0.85;">Direct Email</div>
+            <h2>Send me an email <span class="font-editorial">straight from here.</span></h2>
+            <p>No need to switch tabs. Recruiters or clients can write directly here and deliver straight to your inbox via Web3Forms or Cloudflare Pages.</p>
+          </div>
+          <div class="stack-md">
+            <div><span class="to-chip">To: hello@example.com</span></div>
+            <div class="btn-row" style="padding-top: 0;">
+              <button type="button" class="ghost-pill-btn" data-copy="hello@example.com" data-copy-msg="Sample email copied!">Copy Email</button>
+              <a href="mailto:hello@example.com?subject=Portfolio%20Inquiry" class="ghost-pill-btn">Open Email App &nearr;</a>
+            </div>
+          </div>
+        </div>
+
+        <form class="postcard-form" data-email-form data-status-id="home-email-status">
+          <div class="form-row-2">
+            <div class="field">
+              <label for="home-name">Your Name</label>
+              <input id="home-name" name="sender_name" type="text" required placeholder="Alex Carter" />
+            </div>
+            <div class="field">
+              <label for="home-email">Your Email</label>
+              <input id="home-email" name="sender_email" type="email" required placeholder="alex@company.com" />
+            </div>
+          </div>
+          <div class="field">
+            <label for="home-subject">Subject</label>
+            <input id="home-subject" name="subject" type="text" required placeholder="Interview / Role / Collaboration" />
+          </div>
+          <div class="field">
+            <label for="home-message">Message</label>
+            <textarea id="home-message" name="message" rows="3" required placeholder="Write your message..."></textarea>
+          </div>
+          <div class="form-foot">
+            <span class="mono-label">GitHub + Cloudflare Ready</span>
+            <button type="submit" class="btn btn-primary">Send Email &rarr;</button>
+          </div>
+          <div id="home-email-status" class="form-status"></div>
+        </form>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>&copy; 2026 <strong style="color: var(--ink);">Mohamed Elbana</strong> · Editorial Portfolio Demo</div>
+      <div class="footer-links">
+        <a href="./index.html">Home</a>
+        <a href="./projects.html">Work</a>
+        <a href="./about.html">About</a>
+        <a href="./contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case Study Modal -->
+  <div id="case-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <span id="modal-tag" class="mono-label accent-label"></span>
+          <h3 id="modal-title" style="font-size: 19px; font-weight: 850; margin-top: 4px;"></h3>
+          <div id="modal-meta" style="font-size: 12px; color: var(--ink-muted); margin-top: 2px;"></div>
+        </div>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close">&times;</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+      <div class="modal-foot">
+        <button type="button" class="btn btn-secondary btn-sm" data-close-modal>Close</button>
+        <a href="./contact.html" class="btn btn-primary btn-sm">Send an Email</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="./main.js"></script>
+</body>
+</html>
