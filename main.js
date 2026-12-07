@@ -1,6 +1,6 @@
 /* ==========================================================================
    Mohamed Elbana — Portfolio Interactive Script
-   Theme persistence, focus swap, counters, photo swap, filters, modal & email
+   Theme persistence, focus swap, counters, filters, modal & email
    ========================================================================== */
 
 (function () {
@@ -66,32 +66,7 @@
     });
   }
 
-  // 4. Live Photo Preview Swap
-  const photoInput = document.getElementById("photo-upload-input");
-  if (photoInput) {
-    photoInput.addEventListener("change", (event) => {
-      const file = event.target.files && event.target.files[0];
-      if (!file) return;
-      const reader = new FileReader();
-      reader.onload = (e) => {
-        const img = document.getElementById("user-photo-img");
-        const svg = document.getElementById("sample-portrait-svg");
-        const arch = document.getElementById("portrait-arch");
-        const label = document.getElementById("photo-btn-label");
-        if (img) {
-          img.src = e.target.result;
-          img.classList.add("visible");
-        }
-        if (svg) svg.style.display = "none";
-        if (arch) arch.style.display = "none";
-        if (label) label.textContent = "Change Photo";
-        showToast("Photo preview updated!");
-      };
-      reader.readAsDataURL(file);
-    });
-  }
-
-  // 5. Project Category Filters
+  // 4. Project Category Filters
   const filterBtns = document.querySelectorAll("[data-filter]");
   if (filterBtns.length) {
     filterBtns.forEach((btn) => {
@@ -106,7 +81,7 @@
     });
   }
 
-  // 6. Case Study Breakdown Modal
+  // 5. Case Study Breakdown Modal
   const caseData = {
     novawear: {
       tag: "Paid Social · Sample E-Commerce",
@@ -164,14 +139,12 @@
     document.getElementById("modal-meta").textContent = item.meta;
 
     const kpiHtml = item.kpis
-      .map((k) => `<div class="modal-kpi"><strong>${k.val}</strong><span>${k.label}</span></div>`)
+      .map((k) => '<div class="modal-kpi"><strong>' + k.val + '</strong><span>' + k.label + '</span></div>')
       .join("");
-    const listHtml = item.bullets.map((b) => `<li>${b}</li>`).join("");
+    const listHtml = item.bullets.map((b) => "<li>" + b + "</li>").join("");
 
-    document.getElementById("modal-body").innerHTML = `
-      <div class="modal-kpis">${kpiHtml}</div>
-      <ul class="modal-list">${listHtml}</ul>
-    `;
+    document.getElementById("modal-body").innerHTML =
+      '<div class="modal-kpis">' + kpiHtml + '</div><ul class="modal-list">' + listHtml + "</ul>";
     modal.classList.add("open");
   }
 
@@ -194,7 +167,7 @@
     });
   }
 
-  // 7. Copy to Clipboard Buttons
+  // 6. Copy to Clipboard Buttons
   document.querySelectorAll("[data-copy]").forEach((btn) => {
     btn.addEventListener("click", () => {
       const val = btn.getAttribute("data-copy");
@@ -206,7 +179,7 @@
     });
   });
 
-  // 8. Direct Email Form (Supports live Web3Forms key OR demo/mailto fallback)
+  // 7. Direct Email Form (Supports live Web3Forms key OR demo/mailto fallback)
   document.querySelectorAll("[data-email-form]").forEach((form) => {
     form.addEventListener("submit", async (e) => {
       e.preventDefault();
@@ -236,7 +209,7 @@
           if (data.success) {
             form.reset();
             if (statusEl) {
-              statusEl.textContent = `Message sent! Thanks, ${name} — I'll reply soon.`;
+              statusEl.textContent = "Message sent! Thanks, " + name + " — I'll reply soon.";
               statusEl.classList.add("show");
             }
             showToast("Email sent successfully!");
@@ -249,15 +222,15 @@
 
       form.reset();
       if (statusEl) {
-        const mailtoHref = `mailto:${FALLBACK_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(`From: ${name} (${email})\n\n${message}`)}`;
-        statusEl.innerHTML = `Demo message received from <strong>${escapeHtml(name)}</strong> (Subject: "${escapeHtml(subject)}"). Add your free Web3Forms key in <code>main.js</code> for direct delivery, or <a href="${mailtoHref}" style="text-decoration:underline;font-weight:800;">send via email app &nearr;</a>`;
+        const mailtoHref = "mailto:" + FALLBACK_EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent("From: " + name + " (" + email + ")\n\n" + message);
+        statusEl.innerHTML = "Demo message received from <strong>" + escapeHtml(name) + '</strong> (Subject: "' + escapeHtml(subject) + '"). Add your free Web3Forms key in <code>main.js</code> for direct delivery, or <a href="' + mailtoHref + '" style="text-decoration:underline;font-weight:800;">send via email app &nearr;</a>';
         statusEl.classList.add("show");
       }
       showToast("Demo email submitted!");
     });
   });
 
-  // 9. Demo CV Button
+  // 8. Demo CV Button
   document.querySelectorAll("[data-demo-cv]").forEach((btn) => {
     btn.addEventListener("click", () => {
       showToast("Replace this link with your PDF CV file in the repo!");
