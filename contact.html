@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Mohamed Elbana</title>
+  <meta name="description" content="Send an email directly to Mohamed Elbana or connect via sample portfolio links." />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+  <div class="top-color-strip" aria-hidden="true">
+    <span></span><span></span><span></span>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand-link">
+        <span class="brand-badge">ME</span>
+        <span>
+          <span class="brand-name">Mohamed Elbana</span>
+          <span class="brand-sub">Portfolio · 2026</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="./index.html" class="nav-link">Home</a>
+        <a href="./projects.html" class="nav-link">Work</a>
+        <a href="./about.html" class="nav-link">About</a>
+        <a href="./contact.html" class="nav-link active">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="theme-switcher" title="Switch color palette">
+          <button type="button" class="theme-dot active" data-set-theme="warm" aria-label="Warm Editorial theme"></button>
+          <button type="button" class="theme-dot" data-set-theme="cobalt" aria-label="Swiss Cobalt theme"></button>
+          <button type="button" class="theme-dot" data-set-theme="espresso" aria-label="Warm Dark theme"></button>
+        </div>
+        <a href="./projects.html" class="btn btn-secondary btn-sm hide-sm">View Work</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container page-enter">
+      <div class="section-head bordered">
+        <div>
+          <div class="mono-label accent-label">Get in Touch</div>
+          <h1 class="section-title">Let's talk <span class="font-editorial">over email.</span></h1>
+        </div>
+      </div>
+
+      <div class="two-col-contact">
+        <!-- Sample Contact Cards -->
+        <div class="stack-md">
+          <div class="card card-hover contact-item">
+            <div>
+              <div class="mono-label">SAMPLE EMAIL</div>
+              <div class="contact-item-val">hello@example.com</div>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" data-copy="hello@example.com" data-copy-msg="Sample email copied!">Copy</button>
+          </div>
+
+          <div class="card card-hover contact-item">
+            <div>
+              <div class="mono-label">SAMPLE PHONE</div>
+              <div class="contact-item-val">+20 100 000 0000</div>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" data-copy="+20 100 000 0000" data-copy-msg="Sample phone copied!">Copy</button>
+          </div>
+
+          <div class="card card-hover contact-item">
+            <div>
+              <div class="mono-label">SAMPLE LINKEDIN</div>
+              <div class="contact-item-val">linkedin.com/in/your-profile</div>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" data-copy="https://linkedin.com/in/your-profile" data-copy-msg="Sample LinkedIn copied!">Copy</button>
+          </div>
+
+          <div class="card tint-2" style="padding: 16px 18px; border-radius: var(--radius-lg);">
+            <div class="mono-label">AVAILABILITY</div>
+            <div style="font-size: 13.5px; font-weight: 700; margin-top: 4px;">Cairo, Egypt · Open to On-site &amp; Remote</div>
+          </div>
+        </div>
+
+        <!-- Direct Send Email Form -->
+        <form class="card postcard-form" data-email-form data-status-id="contact-email-status">
+          <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
+            <strong style="font-size: 16px;">Send Me an Email</strong>
+            <span class="tag-pill tint-1" style="font-family: var(--font-mono);">To: hello@example.com</span>
+          </div>
+
+          <div class="form-row-2">
+            <div class="field">
+              <label for="c-name">Your Name</label>
+              <input id="c-name" name="sender_name" type="text" required placeholder="Recruiter / Client" />
+            </div>
+            <div class="field">
+              <label for="c-email">Your Email</label>
+              <input id="c-email" name="sender_email" type="email" required placeholder="name@company.com" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="c-subject">Subject</label>
+            <input id="c-subject" name="subject" type="text" required placeholder="Role / Interview / Collaboration" />
+          </div>
+
+          <div class="field">
+            <label for="c-message">Email Message</label>
+            <textarea id="c-message" name="message" rows="4" required placeholder="Write your message here..."></textarea>
+          </div>
+
+          <div class="form-foot">
+            <a href="mailto:hello@example.com" class="text-link" style="font-size: 12.5px; color: var(--ink-muted);">Or open in your email app &nearr;</a>
+            <button type="submit" class="btn btn-primary">Send Email &rarr;</button>
+          </div>
+
+          <div id="contact-email-status" class="form-status"></div>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>&copy; 2026 <strong style="color: var(--ink);">Mohamed Elbana</strong> · Editorial Portfolio Demo</div>
+      <div class="footer-links">
+        <a href="./index.html">Home</a>
+        <a href="./projects.html">Work</a>
+        <a href="./about.html">About</a>
+        <a href="./contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="./main.js"></script>
+</body>
+</html>
